@@ -1,6 +1,9 @@
 # Repeated letters
 \b([A-Za-z])\g{-1}{2,}\b
 
+# Repeated letters in strings
+\w*?([A-Za-z])\g{-1}{4,}\w*
+
 # marker to ignore all code on line
 ^.*/\* #no-spell-check-line \*/.*$
 # marker to ignore all code on line
